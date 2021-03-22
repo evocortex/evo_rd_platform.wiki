@@ -1,5 +1,3 @@
-# evo-mbed-tools
-
 ## Description 
 Library for CAN communication with evocortex embedded devices.
 
