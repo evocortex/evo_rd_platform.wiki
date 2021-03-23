@@ -1,0 +1,1 @@
+After flashing the jetson tx2 device you may install the example code for your EvoRobot.
