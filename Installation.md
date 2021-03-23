@@ -1,12 +1,13 @@
-After [flashing](https://github.com/evocortex/evo_rd_platform/wiki/Flashing-the-Device) the jetson tx2 device you may install the example code for your EvoRobot.
+After [flashing](https://github.com/evocortex/evo_rd_platform/wiki/Flashing-the-Device) the jetson tx2 device you may install the example code for your EvoRobot. There exist two methods for installation, automatic and manual installation.
 
-There are two methods for installation:
-
-First - Automatic installation script:
+### Automatic installation script
 ```
 wget https://raw.githubusercontent.com/evocortex/evo_rd_platform/master/auto-install.sh
 sudo chmod +x auto-install.sh
 ./auto-install.sh
 ```
 
-Second - Manual installation - See https://github.com/evocortex/evo_rd_platform/wiki/Manual-Installation
+If you received credentials for additional software for your device you may add them at the beginning of the script. **Make sure not to share your credentials - remove them right after installation.**
+
+### Manual installation
+See https://github.com/evocortex/evo_rd_platform/wiki/Manual-Installation
