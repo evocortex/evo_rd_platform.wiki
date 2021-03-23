@@ -8,4 +8,4 @@ EvoRobots are equipped with an nvidia embedded device (version: Jetson TX2) with
 * run "dmesg -w" on host pc
 * Force device to recovery mode; See https://connecttech.com/ftp/pdf/CTIM_ASG016_Manual.pdf (section "Force Recovery Mode") for forcing device to recovery mode for flashing
 * change directory to "bootloader" folder from unzipped image data and run "sudo bash flashcmd.txt" to flash device
-* after flahing the device will boot to normal mode and you may continue with the initial setup process on the jetson device via monitor, mouse and keyboard
+* after flahing the device will boot to normal mode and you may continue with the initial setup process on the jetson device via monitor, mouse and keyboard (see [Installation](https://github.com/evocortex/evo_rd_platform/wiki/Installation))
