@@ -1,4 +1,4 @@
-After flashing the jetson tx2 device you may install the example code for your EvoRobot.
+After [flashing](https://github.com/evocortex/evo_rd_platform/wiki/Flashing-the-Device) the jetson tx2 device you may install the example code for your EvoRobot.
 
 There are two methods for installation:
 
